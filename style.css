@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth; /* IMPORTANT for href scrolling */
+}
+
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 15px 8%;
+    background: linear-gradient(to right, #43a047, #66bb6a);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    box-shadow: solid black 1px 1px 1px;
+
+}
+
+.logo {
+    color: white;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+
+.section {
+    padding: 120px 8% 80px; /* top padding adjusted for fixed navbar */
+    text-align: center;
+}
+
+.home {
+    background: linear-gradient(to bottom, #e8f5e9, #ffffff);
+}
+
+.features {
+    background: #ffffff;
+}
+
+.habits {
+    background: #f1f8e9;
+}
+
+.benefits {
+    background: linear-gradient(to right, #e3f2fd, #ffffff);
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.card {
+    width: 220px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+/* STICKY CHAT BOX */
+.chat-sticky {
+    position: sticky;
+    top: 150px;           /* sticks after scrolling */
+    float: right;         /* stays on right side */
+    margin-right: 20px;
+
+    width: 220px;
+    padding: 15px;
+
+    background: linear-gradient(to bottom, #66bb6a, #43a047);
+    color: white;
+
+    border-radius: 15px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+.chat-sticky h4 {
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.chat-sticky p {
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.chat-sticky button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 20px;
+    background-color: white;
+    color: #2e7d32;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Hover Effect */
+.chat-sticky button:hover {
+    background-color: #e8f5e9;
+}
